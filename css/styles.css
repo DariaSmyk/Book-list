@@ -1,0 +1,262 @@
+:root {
+    --font-family: "Cabin", sans-serif;
+  }
+
+body{
+    font-family: "Cabin Regular", "Cabin Medium", "Cabin Bold", "Cabin SemiBold";
+    color: #1f1f1f;
+    background-color: #eeeeef;
+  }
+/*region header*/
+  .nav-top{
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    background-color: #10bbd5;
+    height: 72px;
+  }
+  
+  .menu-content-top{
+    width: 100%;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #10bbd5;
+    margin-top: 16px;
+    margin-right: 52px;
+    margin-bottom: 16px;
+    margin-left: 52px;
+    flex-direction: row;
+  }
+
+  .logo{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 4px;
+    font-family: "Cabin", sans-serif;
+    font-weight: 700;
+    font-size: 24px;
+    color: #f8fdfe;
+  }
+
+  .price-cart{
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+  }
+
+  .nav-bottom{
+    background-color: #fff;
+    max-height: 32px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 4px 52px;
+    font-family: "Cabin", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 1.5;
+    color: #000;
+  }
+
+  .menu{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+  }
+
+  .menu-link{
+    font-family: "Cabin", sans-serif;
+    font-weight: 400;
+    font-size: 16px; 
+    line-height: 1.5;
+    color: #000;
+  }
+  
+  a{
+    text-decoration: none;
+  }
+
+  .price-header{
+    font-family: "Cabin", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 1.5;
+    color: #f8fdfe;
+  }
+
+  .cart{
+    width: 40px;
+    height: 40px;
+  }
+
+  .logo-img{
+    width: 26px;
+    height: 28px;
+  }
+  /*end region header*/
+  /*region section book list*/
+  .title{
+    font-family: "Cabin", sans-serif;
+    font-weight: 600;
+    font-size: 32px;
+    line-height: 1.25;
+    color: #1f1f1f;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    margin-left: 52px;
+    border-bottom: 1px solid #a8a8a8;
+    margin-bottom: 50px;
+    margin-right: 52px;
+    padding-top: 32px;
+    padding-bottom: 23px;
+  }
+
+.book-list{
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  margin-left: 52px;
+  margin-right: 52px;
+}
+
+.book-list>li{
+  width: calc(25% - 24px);
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.li-content{
+  width: 242px;
+  margin: 32px;
+}
+
+.li-content>img{
+  margin-left: 32px;
+  margin-right: 32px;
+} 
+
+.book-title{
+  font-family: "Cabin", sans-serif;
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 1.4;
+  color: #1f1f1f;
+  padding-top: 16px;
+  padding-bottom: 1px;
+  border-bottom: 1px solid #a8a8a8;
+} 
+
+.author{
+  font-family: "Cabin", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  color: #8e8e8e;
+} 
+
+.price{
+  font-family: "Cabin", sans-serif;
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 1.33333;
+  color: #e90000;
+  padding-top: 8px;
+  padding-bottom: 16px;
+}
+
+.past-price{
+  font-family: "Cabin", sans-serif;
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 1.33333;
+  color: #8e8e8e;
+  padding-top: 8px;
+  padding-bottom: 16px;
+  text-decoration: line-through;
+}
+
+.price-line{
+  display: flex;
+  flex-direction: row;
+  gap: 24px;
+}
+
+.add{
+  border: 0px;
+  border-radius: 4px;
+  padding: 8px 24px;
+  width: 242px;
+  height: 40px;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  font-family: "Cabin", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  text-align: center;
+  color: #f8fdfe;
+  background-color: #4c394e;
+  transition: 0.3s;
+}
+
+.add:hover{
+  background-color: #744978;
+}
+
+.end-up{
+  border: 0px;
+  border-radius: 4px;
+  padding: 8px 24px;
+  width: 242px;
+  height: 40px;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  font-family: "Cabin", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  text-align: center;
+  color: #f8fdfe;
+  background-color: #4d762d;
+  transition: 0.3s;
+}
+
+.end-up:hover{
+  background-color: #6db236;
+}
+/*end region section book list*/
+/*region footer*/
+.footer{
+  background-color: #4c394e;
+  height: 88px;
+  margin-top: 120px;
+}
+
+.list-footer{
+font-family: "Cabin", sans-serif;
+font-weight: 400;
+font-size: 16px;
+line-height: 1.5;
+color: #f8fdfe;
+height: 24px;
+padding: 32px 52px 32px 52px;
+display: flex;
+flex-direction: row;
+justify-content: space-between;
+align-items: center;
+}
+/*end region footer*/
